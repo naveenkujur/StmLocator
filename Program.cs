@@ -1,4 +1,4 @@
-﻿using Nori;
+using Nori;
 
 class Program {
    static void Main (string[] args) {
